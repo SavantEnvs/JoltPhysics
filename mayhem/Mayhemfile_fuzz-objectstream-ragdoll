@@ -1,0 +1,9 @@
+project: savantenvs/JoltPhysics
+target: fuzz-objectstream-ragdoll
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-objectstream-ragdoll/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_objectstream_ragdoll
+    libfuzzer: true
+    timeout: 10

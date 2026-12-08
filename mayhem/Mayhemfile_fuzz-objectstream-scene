@@ -1,0 +1,9 @@
+project: savantenvs/JoltPhysics
+target: fuzz-objectstream-scene
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-objectstream-scene/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_objectstream_scene
+    libfuzzer: true
+    timeout: 10

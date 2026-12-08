@@ -1,0 +1,2 @@
+# Fuzz seeds are byte-exact inputs: never convert line endings
+*/testsuite/* -text

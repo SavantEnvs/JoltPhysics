@@ -1,0 +1,6 @@
+project: savantenvs/JoltPhysics
+target: fuzz-physics-step
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_physics_step
+    libfuzzer: true
+    timeout: 10
