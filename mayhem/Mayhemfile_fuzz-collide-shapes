@@ -1,0 +1,6 @@
+project: savantenvs/JoltPhysics
+target: fuzz-collide-shapes
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_collide_shapes
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,6 @@
+project: savantenvs/JoltPhysics
+target: fuzz-shape-queries
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_shape_queries
+    libfuzzer: true
+    timeout: 10

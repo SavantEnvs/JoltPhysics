@@ -1,0 +1,9 @@
+project: savantenvs/JoltPhysics
+target: fuzz-debug-playback
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-debug-playback/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_debug_playback -rss_limit_mb=512 -malloc_limit_mb=512
+    libfuzzer: true
+    timeout: 10
